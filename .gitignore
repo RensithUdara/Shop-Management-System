@@ -39,7 +39,5 @@ Thumbs.db
 # Logs
 *.log
 node_modules
-.env
 .env.example
-.env.local
-.env.production
+config.bat
